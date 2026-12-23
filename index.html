@@ -74,58 +74,19 @@
               <aside class="mega__card">
                 <p class="mega__card-title">Not sure what your pet needs?</p>
                 <p>Book a wellness examination and our vets will guide you.</p>
-                <a href="#book" class="mega__btn" data-service="Wellness Examination">Book a check-up <span aria-hidden="true">&rarr;</span></a>
+                <a href="https://vetriva.118-107-139-87.sslip.io/book/vetriva" class="mega__btn">Book a check-up <span aria-hidden="true">&rarr;</span></a>
                 <a href="tel:+923239737896" class="mega__phone">or call +92 323 9737896</a>
               </aside>
             </div>
           </div>
         </div>
-        <div class="nav__item has-mega" id="productsMenu">
-          <a href="dog-products.html" class="nav__link nav__link--plain" aria-haspopup="true">Products <svg class="nav__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
-          <button class="mega-toggle" type="button" aria-expanded="false" aria-controls="megaProducts" aria-label="Show products"><svg class="nav__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
-          <div class="mega mega--products" id="megaProducts">
-            <div class="container mega__inner">
-              <div class="prod">
-                <div class="prod__img"><img src="assets/img/pets/terrier.webp" alt="" width="842" height="860" loading="lazy"></div>
-                <div class="prod__body">
-                  <a href="dog-products.html" class="prod__title">Dog <span aria-hidden="true">&rarr;</span></a>
-                  <p class="prod__blurb">Everything your dog needs, recommended by our vets.</p>
-                  <ul class="prod__list">
-                    <li><a href="dog-products.html#food">Food</a></li>
-                    <li><a href="dog-products.html#treats">Treats</a></li>
-                    <li><a href="dog-products.html#toys">Toys</a></li>
-                    <li><a href="dog-products.html#accessories">Accessories</a></li>
-                    <li><a href="dog-products.html#grooming">Grooming</a></li>
-                    <li><a href="dog-products.html#health-care">Health Care</a></li>
-                  </ul>
-                </div>
-              </div>
-              <div class="prod">
-                <div class="prod__img"><img src="assets/img/pets/cat-tabby.webp" alt="" width="696" height="760" loading="lazy"></div>
-                <div class="prod__body">
-                  <a href="cat-products.html" class="prod__title">Cat <span aria-hidden="true">&rarr;</span></a>
-                  <p class="prod__blurb">Quality essentials for happy, healthy cats.</p>
-                  <ul class="prod__list">
-                    <li><a href="cat-products.html#food">Food</a></li>
-                    <li><a href="cat-products.html#treats">Treats</a></li>
-                    <li><a href="cat-products.html#toys">Toys</a></li>
-                    <li><a href="cat-products.html#accessories">Accessories</a></li>
-                    <li><a href="cat-products.html#grooming">Grooming</a></li>
-                    <li><a href="cat-products.html#health-care">Health Care</a></li>
-                  </ul>
-                </div>
-              </div>
-              <aside class="mega__card">
-                <p class="mega__card-title">Order on WhatsApp</p>
-                <p>Ask us about availability and prices, then collect from the clinic.</p>
-                <a href="https://wa.me/923239737896?text=Hello%20Vetriva%2C%20I%20would%20like%20to%20ask%20about%20your%20pet%20products." class="mega__btn" target="_blank" rel="noopener">Chat with us <span aria-hidden="true">&rarr;</span></a>
-              </aside>
-            </div>
-          </div>
-        </div>
-        <a href="#facility">Facility</a>
-        <a href="#why">Why Us</a>
+        <a href="shop.html">Shop</a>
+        <a href="gallery.html">Gallery</a>
         <a href="#contact">Contact</a>
+        <a href="https://vetriva.118-107-139-87.sslip.io/book/vetriva" class="header-cta">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18M9 15l2 2 4-4"/></svg>
+          Book Appointment
+        </a>
         <!-- TODO: replace with the clinic's real phone number -->
         <a href="tel:+923239737896" class="phone-pill">
           <span class="phone-pill__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>
@@ -140,37 +101,93 @@
   </header>
 
   <main>
-    <section class="hero texture" id="home">
+    <section class="hero" id="home">
+      <!-- faint paw prints in the background -->
+      <span class="hero__paw hero__paw--1" aria-hidden="true"></span>
+      <span class="hero__paw hero__paw--3" aria-hidden="true"></span>
+      <span class="hero__paw hero__paw--4" aria-hidden="true"></span>
+
+      <!-- heartbeat line across the hero, with a glowing pulse travelling along it -->
+      <svg class="hero__ecg" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path class="hero__ecg-base" pathLength="1000" d="M0 70h260l18-22 16 44 22-92 24 120 18-50h330l14-16 12 30 18-64 20 86 14-36h300l16-20 14 40 20-74 22 98 16-44h268"/>
+        <path class="hero__ecg-pulse" pathLength="1000" d="M0 70h260l18-22 16 44 22-92 24 120 18-50h330l14-16 12 30 18-64 20 86 14-36h300l16-20 14 40 20-74 22 98 16-44h268"/>
+      </svg>
+
+      <!-- paw prints walking across the bottom of the hero -->
+      <div class="hero__trail" aria-hidden="true"><span class="hero__step" style="--i: 0"></span><span class="hero__step" style="--i: 1"></span><span class="hero__step" style="--i: 2"></span><span class="hero__step" style="--i: 3"></span><span class="hero__step" style="--i: 4"></span><span class="hero__step" style="--i: 5"></span><span class="hero__step" style="--i: 6"></span></div>
+
       <div class="container hero__grid">
         <div class="hero__copy">
-          <h1>Expert Care For <span class="script">Your Best Friend</span></h1>
-          <p class="hero__lead">Trusted veterinary care for your pets in Islamabad, from routine check-ups and vaccinations to surgery, delivered with a gentle touch.</p>
+          <p class="hero__eyebrow hero__in" style="--d: .05s"><span class="hero__live" aria-hidden="true"></span>Vetriva Animal Hospital</p>
+          <h1>
+            <span class="hero__line hero__in" style="--d: .15s">Expert Care For</span>
+            <span class="hero__line hero__in" style="--d: .28s"><span class="hero__accent">Your Best Friend<svg class="hero__swoosh" viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M4 14C70 6 160 4 296 10"/></svg></span></span>
+          </h1>
+          <p class="hero__lead hero__in" style="--d: .42s">Trusted veterinary care for your pets in Islamabad, from routine check-ups and vaccinations to surgery, delivered with a gentle touch.</p>
+          <div class="hero__actions hero__in" style="--d: .56s">
+            <a href="https://vetriva.118-107-139-87.sslip.io/book/vetriva" class="hero__btn">
+              <span>Book Now</span>
+              <svg class="hero__btn-paw" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="5.5" cy="9.5" rx="2" ry="2.6" transform="rotate(-20 5.5 9.5)"/><ellipse cx="9.6" cy="5" rx="2" ry="2.7"/><ellipse cx="14.4" cy="5" rx="2" ry="2.7"/><ellipse cx="18.5" cy="9.5" rx="2" ry="2.6" transform="rotate(20 18.5 9.5)"/><path d="M12 11c-3 0-6.2 4-6.2 6.6 0 1.8 1.4 2.6 3 2.6 1.3 0 2.1-.7 3.2-.7s1.9.7 3.2.7c1.6 0 3-.8 3-2.6C18.2 15 15 11 12 11z"/></svg>
+            </a>
+          </div>
+          <ul class="hero__trust">
+            <li class="hero__in" style="--d: .7s">
+              <span class="hero__trust-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 2v2M5 2v2"/><path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1"/><path d="M8 15a6 6 0 0 0 12 0v-3"/><circle cx="20" cy="10" r="2"/></svg></span>
+              <span><strong>Caring Vets</strong>Qualified &amp; gentle team</span>
+            </li>
+            <li class="hero__in" style="--d: .8s">
+              <span class="hero__trust-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
+              <span><strong>Fear-Free Handling</strong>Low-stress visits</span>
+            </li>
+            <li class="hero__in" style="--d: .9s">
+              <span class="hero__trust-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span>
+              <span><strong>In-House Diagnostics</strong>Lab, X-ray &amp; ultrasound</span>
+            </li>
+          </ul>
         </div>
 
         <div class="hero__visual">
-          <div class="hero__ring" aria-hidden="true"></div>
-          <!-- Puppy peeking over a ledge. The head is a 31-frame turn (far left to far right) drawn on the
-               canvas and scrubbed by the cursor; the still (looking to the front) is shown until the frames have loaded. -->
-          <div class="pup" id="pup" role="img" aria-label="A Rottweiler puppy peeking over a ledge">
-            <div class="pup__heads">
-              <img src="assets/img/puppy/frames/f15.webp" alt="" class="pup__head" width="1090" height="924" fetchpriority="high">
-              <canvas class="pup__canvas" width="1090" height="924" hidden></canvas>
+          <div class="hero__stage">
+            <span class="hero__glow" data-depth="10" aria-hidden="true"></span>
+            <img src="assets/img/photos/dogs-group.webp" alt="Five happy dogs sitting together" class="hero__dog" width="955" height="629" fetchpriority="high">
+
+            <!-- hand-drawn doodles -->
+            <svg class="doodle doodle--heart" data-depth="22" viewBox="0 0 48 44" aria-hidden="true"><path d="M24 40C10 30 4 22 5 13.5 6 7 12 3.5 17.5 5c3.2.9 5.2 3.3 6.5 6 1.3-2.7 3.4-5.2 6.8-6 5.6-1.3 11.3 2.6 11.7 9.2C43 22.5 36.5 30.5 24 40Z"/></svg>
+            <svg class="doodle doodle--spark" data-depth="18" viewBox="0 0 60 50" aria-hidden="true"><path d="M8 40c2-7 5-11 9-14"/><path d="M24 30c1-9 3-15 6-20"/><path d="M38 32c3-6 7-10 13-13"/></svg>
+            <svg class="doodle doodle--leaf" data-depth="20" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 40 38 10"/><path d="M38 10c-9 0-14 3-16 10"/><path d="M38 10c0 9-3 14-10 16"/><path d="M30 18c-7 0-11 3-13 9"/><path d="M30 18c0 7-3 11-9 13"/></svg>
+            <i class="hero__dot hero__dot--navy" data-depth="30" aria-hidden="true"></i>
+            <i class="hero__dot hero__dot--teal" data-depth="26" aria-hidden="true"></i>
+
+            <!-- paw with a medical cross, sending out pulse rings -->
+            <span class="hero__medpaw" data-depth="24" aria-hidden="true">
+              <svg class="hero__medpaw-paw" viewBox="0 0 24 24"><ellipse cx="5.5" cy="9.5" rx="2" ry="2.6" transform="rotate(-20 5.5 9.5)"/><ellipse cx="9.6" cy="5" rx="2" ry="2.7"/><ellipse cx="14.4" cy="5" rx="2" ry="2.7"/><ellipse cx="18.5" cy="9.5" rx="2" ry="2.6" transform="rotate(20 18.5 9.5)"/><path d="M12 11c-3 0-6.2 4-6.2 6.6 0 1.8 1.4 2.6 3 2.6 1.3 0 2.1-.7 3.2-.7s1.9.7 3.2.7c1.6 0 3-.8 3-2.6C18.2 15 15 11 12 11z"/></svg>
+              <svg class="hero__medpaw-cross" viewBox="0 0 24 24"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></svg>
+            </span>
+
+            <!-- floating info cards -->
+            <div class="hero__chip hero__chip--a" data-depth="14" aria-hidden="true">
+              <span class="hero__chip-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M11 2v2M5 2v2"/><path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1"/><path d="M8 15a6 6 0 0 0 12 0v-3"/><circle cx="20" cy="10" r="2"/></svg></span>
+              <span><strong>Wellness Exams</strong><small>Head-to-tail check-ups</small></span>
             </div>
-            <!-- The puppy rests its paws on this bone; the shaft's top edge lines up with the cut-off of the head frames -->
-            <a href="#book" class="bone" aria-label="Book an appointment">
-              <img src="assets/img/bone.webp" alt="" class="bone__img" width="2000" height="520" fetchpriority="high">
-              <span class="bone__label">
-                <span>Book now</span>
-                <span class="bone__arrow"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-              </span>
-            </a>
-            <img src="assets/img/puppy/paws.webp" alt="" class="pup__paws" width="1090" height="924">
+            <div class="hero__chip hero__chip--b" data-depth="18" aria-hidden="true">
+              <span class="hero__chip-icon hero__chip-icon--navy"><svg class="icon" viewBox="0 0 24 24"><path d="m18 2 4 4M17 7l3-3M19 9 8.7 19.3a2.4 2.4 0 0 1-3.4 0l-.6-.6a2.4 2.4 0 0 1 0-3.4L15 5M9 11l4 4M5 19l-3 3M14 4l6 6"/></svg></span>
+              <span><strong>Vaccinations</strong><small>On schedule, every time</small></span>
+              <span class="hero__chip-check"><svg viewBox="0 0 24 24"><path d="m6 12 4 4 8-8"/></svg></span>
+            </div>
+
+            <!-- speech-bubble badge -->
+            <div class="hero__badge" data-depth="16" aria-hidden="true">
+              <svg class="hero__badge-ring" viewBox="0 0 140 130"><path d="M70 8c34 0 60 22 60 52s-24 52-58 52c-9 0-17-1.6-24-4.6L24 122l6-22C16 90 9 76 9 60 9 30 36 8 70 8Z"/><path d="M116 22c8 7 13 16 15 26" class="hero__badge-tick"/></svg>
+              <span class="hero__badge-text"><small>Gentle</small><strong>Expert</strong><em>Pet Care</em></span>
+            </div>
           </div>
         </div>
       </div>
 
-      <svg class="wave wave--bottom" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true">
-        <path d="M0 150c180-10 330 40 520 36 230-5 330-90 560-120 140-18 250-6 360 10v124H0Z"/>
+      <!-- brush-stroke edge into the next section -->
+      <svg class="hero__edge" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 62c40-6 70 6 110 0s60-14 100-8 70 16 120 10 80-20 130-16 60 14 110 12 70-12 120-14 80 10 130 8 60-16 110-14 70 14 120 12 60-10 110-12 70 8 120 6 60-10 110-8 50 8 50 8v74H0Z"/>
+        <path d="M0 78c60-4 120 8 200 2s140-12 220-6 160 14 260 8 160-14 260-10 150 12 260 8 120-8 240-6v46H0Z" opacity=".9"/>
       </svg>
     </section>
 
@@ -183,49 +200,57 @@
         </div>
 
         <div class="cards">
-          <article class="card reveal">
+          <article class="card card--photo reveal">
+            <div class="card__media"><img src="assets/img/cards/consultations.webp" alt="A vet and a nurse examining a small dog" width="720" height="540" loading="lazy" decoding="async"></div>
             <span class="card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 5.2C8.5 4 6.2 3.6 4.5 4.6 3 5.5 2.6 8.6 3.4 10.6c.4 1 1.5 1.2 2.1.6M14 5.2c1.5-1.2 3.8-1.6 5.5-.6 1.5.9 1.9 4 1.1 6-.4 1-1.5 1.2-2.1.6"/><path d="M6 9.5C6 6.9 8.7 5 12 5s6 1.9 6 4.5V14a6 6 0 0 1-12 0z"/><path d="M10.8 14.5h2.4L12 16z"/><circle cx="9.5" cy="11" r=".5"/><circle cx="14.5" cy="11" r=".5"/></svg></span>
             <h3>Consultations</h3>
             <p>Wellness exams, illness diagnosis and personalised treatment plans.</p>
             <a href="service-wellness-examination.html" class="card__link">Learn more <span aria-hidden="true">&rarr;</span></a>
           </article>
-          <article class="card reveal">
+          <article class="card card--photo reveal">
+            <div class="card__media"><img src="assets/img/cards/vaccinations.webp" alt="A cat being given a vaccination" width="720" height="540" loading="lazy" decoding="async"></div>
             <span class="card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m18 2 4 4M17 7l3-3M19 9 8.7 19.3a2.4 2.4 0 0 1-3.4 0l-.6-.6a2.4 2.4 0 0 1 0-3.4L15 5M9 11l4 4M5 19l-3 3M14 4l6 6"/></svg></span>
             <h3>Vaccinations</h3>
             <p>Core and lifestyle vaccines, rabies shots and deworming on schedule.</p>
             <a href="service-vaccination.html" class="card__link">Learn more <span aria-hidden="true">&rarr;</span></a>
           </article>
-          <article class="card reveal">
+          <article class="card card--photo reveal">
+            <div class="card__media"><img src="assets/img/cards/surgery.webp" alt="Vets preparing a dog for surgery" width="720" height="540" loading="lazy" decoding="async"></div>
             <span class="card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M12 8v8M8 12h8"/></svg></span>
             <h3>Surgery</h3>
             <p>Spay &amp; neuter, soft-tissue and orthopaedic procedures done safely.</p>
             <a href="service-surgery.html" class="card__link">Learn more <span aria-hidden="true">&rarr;</span></a>
           </article>
-          <article class="card reveal">
+          <article class="card card--photo reveal">
+            <div class="card__media"><img src="assets/img/cards/grooming.webp" alt="A dog being brushed during grooming" width="720" height="540" loading="lazy" decoding="async"></div>
             <span class="card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg></span>
             <h3>Pet Grooming</h3>
             <p>Your pet will leave feeling happy, looking great and smelling fresh.</p>
             <a href="service-grooming.html" class="card__link">Learn more <span aria-hidden="true">&rarr;</span></a>
           </article>
-          <article class="card reveal">
+          <article class="card card--photo reveal">
+            <div class="card__media"><img src="assets/img/cards/diagnostics.webp" alt="Blood samples being tested in the lab" width="720" height="540" loading="lazy" decoding="async"></div>
             <span class="card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6.5L4.5 19A1.5 1.5 0 0 0 5.8 21h12.4a1.5 1.5 0 0 0 1.3-2L14 9.5V3"/><path d="M7 15h10"/></svg></span>
             <h3>Diagnostics &amp; Lab</h3>
             <p>Blood work, X-ray and ultrasound for fast, accurate answers.</p>
             <a href="service-laboratory.html" class="card__link">Learn more <span aria-hidden="true">&rarr;</span></a>
           </article>
-          <article class="card reveal">
+          <article class="card card--photo reveal">
+            <div class="card__media"><img src="assets/img/cards/dental.webp" alt="A dog having its teeth cleaned" width="720" height="540" loading="lazy" decoding="async"></div>
             <span class="card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5c-1.5-2-4.5-2.5-6.5-1S3 9 4 12c.7 2 1 4 1.5 6 .3 1.5 1 2.5 2 2.5s1.5-1 2-3c.4-1.5 1-2.5 2.5-2.5s2.1 1 2.5 2.5c.5 2 1 3 2 3s1.7-1 2-2.5c.5-2 .8-4 1.5-6 1-3 .5-6-1.5-7.5s-5-1-6.5 1z"/></svg></span>
             <h3>Dental Care</h3>
             <p>Scaling, polishing and extractions for healthy, pain-free mouths.</p>
             <a href="service-dentistry.html" class="card__link">Learn more <span aria-hidden="true">&rarr;</span></a>
           </article>
-          <article class="card reveal">
+          <article class="card card--photo reveal">
+            <div class="card__media"><img src="assets/img/cards/emergency.webp" alt="A vet listening to a small dog with a stethoscope" width="720" height="540" loading="lazy" decoding="async"></div>
             <span class="card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span>
             <h3>Emergency Care</h3>
             <p>Prompt stabilisation and treatment when your pet needs help fast.</p>
             <a href="tel:+923239737896" class="card__link">Call now <span aria-hidden="true">&rarr;</span></a>
           </article>
-          <article class="card reveal">
+          <article class="card card--photo reveal">
+            <div class="card__media"><img src="assets/img/cards/nutrition.webp" alt="A dog being weighed on a scale" width="720" height="540" loading="lazy" decoding="async"></div>
             <span class="card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9V3.5l4 3a9 9 0 0 1 6 0l4-3V9c1 1.2 1.5 2.6 1.5 4.2 0 4-3.8 6.8-8.5 6.8s-8.5-2.8-8.5-6.8C3.5 11.6 4 10.2 5 9z"/><path d="M11 15.5h2l-1 1z"/><circle cx="9" cy="12.5" r=".5"/><circle cx="15" cy="12.5" r=".5"/></svg></span>
             <h3>Nutrition &amp; Wellness</h3>
             <p>Diet plans, weight management and senior-pet care advice.</p>
@@ -239,10 +264,12 @@
     <section class="section facility" id="facility">
       <div class="container facility__grid">
         <div class="facility__art reveal">
-          <svg class="facility__blob" viewBox="0 0 700 560" preserveAspectRatio="none" aria-hidden="true">
-            <path d="M0 40c90-30 210-50 330-20 120 30 210 30 290 90 70 52 90 140 60 220-30 80-110 120-140 170-30 50-100 70-200 55C230 538 120 560 0 540Z"/>
-          </svg>
-          <img src="assets/img/photos/kitten.webp" alt="A playful kitten reaching up with its paw" class="facility__kitten" width="572" height="1000" loading="lazy">
+          <div class="facility__shape">
+            <div class="facility__shape-in">
+              <img src="assets/img/photos/clinic-front.webp" alt="The Vetriva Animal Hospital clinic front, with its emergency, home services and grooming signs" width="1216" height="916" loading="lazy" decoding="async">
+            </div>
+          </div>
+          <span class="facility__chip"><span class="facility__chip-dot" aria-hidden="true"></span>24/7 Emergency Service</span>
           <span class="paw paw--a" aria-hidden="true"></span>
           <span class="paw paw--b" aria-hidden="true"></span>
         </div>
@@ -266,7 +293,7 @@
             </div>
           </div>
 
-          <a href="#book" class="btn btn--primary reveal">Book a Visit</a>
+          <a href="https://vetriva.118-107-139-87.sslip.io/book/vetriva" class="btn btn--primary reveal">Book a Visit</a>
         </div>
       </div>
     </section>
@@ -322,99 +349,107 @@
       </div>
     </section>
 
+    <!-- ============ SMART PET CARE (CoreVet) ============ -->
+    <section class="section smart" id="smart-care">
+      <img class="smart__pets smart__pets--l reveal" src="assets/img/photos/pets-left.webp" width="462" height="1250" alt="" aria-hidden="true" loading="lazy" decoding="async">
+      <img class="smart__pets smart__pets--r reveal" src="assets/img/photos/pets-right.webp" width="438" height="1250" alt="" aria-hidden="true" loading="lazy" decoding="async">
+      <div class="container">
+        <div class="section__head smart__head reveal">
+          <p class="smart__kicker">Smart Pet Care</p>
+          <h2>How We Care for Your Pet</h2>
+          <p>We keep track of your pet's health so you don't have to. From records to reminders, everything is organised and available whenever you need it.</p>
+        </div>
+
+        <div class="smart__grid">
+          <article class="care reveal">
+            <div class="care__card">
+              <span class="care__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4M12 16h4M8 11h.01M8 16h.01"/></svg></span>
+              <div>
+                <h3>Digital Pet Records</h3>
+                <p>Your pet's complete health profile is stored securely and kept up to date at every visit.</p>
+              </div>
+            </div>
+          </article>
+          <article class="care reveal">
+            <div class="care__card">
+              <span class="care__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 2v2M5 2v2"/><path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1"/><path d="M8 15a6 6 0 0 0 12 0v-3"/><circle cx="20" cy="10" r="2"/></svg></span>
+              <div>
+                <h3>Consultation History</h3>
+                <p>Every consultation, diagnosis and treatment is logged, so you can request full details at any time.</p>
+              </div>
+            </div>
+          </article>
+          <article class="care reveal">
+            <div class="care__card">
+              <span class="care__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></span>
+              <div>
+                <h3>Vaccination Reminders</h3>
+                <p>We remind you on WhatsApp ahead of time, so your pet never misses a vaccination.</p>
+              </div>
+            </div>
+          </article>
+          <article class="care reveal">
+            <div class="care__card">
+              <span class="care__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M9 16l2 2 4-4"/></svg></span>
+              <div>
+                <h3>Deworming Tracking</h3>
+                <p>We monitor deworming schedules and let you know exactly when the next dose is due.</p>
+              </div>
+            </div>
+          </article>
+          <article class="care reveal">
+            <div class="care__card">
+              <span class="care__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="m9 15 2 2 4-4"/></svg></span>
+              <div>
+                <h3>Certificates in One Click</h3>
+                <p>Vaccination records and health certificates are ready to issue whenever you need them.</p>
+              </div>
+            </div>
+          </article>
+          <article class="care reveal">
+            <div class="care__card">
+              <span class="care__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span>
+              <div>
+                <h3>Pet Diary</h3>
+                <p>A maintained diary of your pet's care, milestones and follow-ups, all in one place.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="smart__banner reveal">
+          <span class="smart__badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <div>
+            <h3>Your pet's records, one click away</h3>
+            <p>Every visit is managed on <a href="https://nextcore.com.pk/core-products/corevet/" target="_blank" rel="noopener">CoreVet</a>, our professional veterinary system, so history, vaccinations and certificates are always ready when you need them.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ============ BOOKING ============ -->
     <section class="booking texture" id="book">
       <svg class="wave wave--top" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true">
         <path d="M0 0h1440v40c-160 50-330 80-520 50C700 56 560 110 360 104 210 100 90 60 0 70Z"/>
       </svg>
 
-      <div class="container booking__grid">
-        <div class="booking__copy">
+      <div class="container booking__inner">
+        <div class="booking__head">
           <h2 class="reveal">Book An <span class="script">Appointment</span></h2>
-          <p class="reveal">Fill in the form and your request goes straight to us on WhatsApp. We'll confirm your time shortly.</p>
+          <p class="reveal">Choose the service you need and a time that suits you. It takes about a minute.</p>
           <ul class="booking__perks reveal">
             <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24"><ellipse cx="5.4" cy="10.4" rx="2.1" ry="2.6" transform="rotate(-20 5.4 10.4)"/><ellipse cx="9.5" cy="5.9" rx="2.1" ry="2.7" transform="rotate(-6 9.5 5.9)"/><ellipse cx="14.5" cy="5.9" rx="2.1" ry="2.7" transform="rotate(6 14.5 5.9)"/><ellipse cx="18.6" cy="10.4" rx="2.1" ry="2.6" transform="rotate(20 18.6 10.4)"/><path d="M12 11.6c-3 0-6.1 3.7-6.1 6.3 0 1.7 1.3 2.5 2.9 2.5 1.3 0 2.1-.7 3.2-.7s1.9.7 3.2.7c1.6 0 2.9-.8 2.9-2.5 0-2.6-3.1-6.3-6.1-6.3z"/></svg></span>Dogs, cats, birds, rabbits &amp; small pets</li>
             <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24"><ellipse cx="5.4" cy="10.4" rx="2.1" ry="2.6" transform="rotate(-20 5.4 10.4)"/><ellipse cx="9.5" cy="5.9" rx="2.1" ry="2.7" transform="rotate(-6 9.5 5.9)"/><ellipse cx="14.5" cy="5.9" rx="2.1" ry="2.7" transform="rotate(6 14.5 5.9)"/><ellipse cx="18.6" cy="10.4" rx="2.1" ry="2.6" transform="rotate(20 18.6 10.4)"/><path d="M12 11.6c-3 0-6.1 3.7-6.1 6.3 0 1.7 1.3 2.5 2.9 2.5 1.3 0 2.1-.7 3.2-.7s1.9.7 3.2.7c1.6 0 2.9-.8 2.9-2.5 0-2.6-3.1-6.3-6.1-6.3z"/></svg></span>Walk-ins welcome, emergencies prioritised</li>
-            <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24"><ellipse cx="5.4" cy="10.4" rx="2.1" ry="2.6" transform="rotate(-20 5.4 10.4)"/><ellipse cx="9.5" cy="5.9" rx="2.1" ry="2.7" transform="rotate(-6 9.5 5.9)"/><ellipse cx="14.5" cy="5.9" rx="2.1" ry="2.7" transform="rotate(6 14.5 5.9)"/><ellipse cx="18.6" cy="10.4" rx="2.1" ry="2.6" transform="rotate(20 18.6 10.4)"/><path d="M12 11.6c-3 0-6.1 3.7-6.1 6.3 0 1.7 1.3 2.5 2.9 2.5 1.3 0 2.1-.7 3.2-.7s1.9.7 3.2.7c1.6 0 2.9-.8 2.9-2.5 0-2.6-3.1-6.3-6.1-6.3z"/></svg></span>Quick confirmation on WhatsApp</li>
+            <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24"><ellipse cx="5.4" cy="10.4" rx="2.1" ry="2.6" transform="rotate(-20 5.4 10.4)"/><ellipse cx="9.5" cy="5.9" rx="2.1" ry="2.7" transform="rotate(-6 9.5 5.9)"/><ellipse cx="14.5" cy="5.9" rx="2.1" ry="2.7" transform="rotate(6 14.5 5.9)"/><ellipse cx="18.6" cy="10.4" rx="2.1" ry="2.6" transform="rotate(20 18.6 10.4)"/><path d="M12 11.6c-3 0-6.1 3.7-6.1 6.3 0 1.7 1.3 2.5 2.9 2.5 1.3 0 2.1-.7 3.2-.7s1.9.7 3.2.7c1.6 0 2.9-.8 2.9-2.5 0-2.6-3.1-6.3-6.1-6.3z"/></svg></span>Booking confirmation sent by email</li>
           </ul>
-          <img src="assets/img/photos/beagle.webp" alt="A smiling beagle" class="booking__dog" width="690" height="800" loading="lazy">
+          <div class="booking__actions reveal">
+            <a href="https://vetriva.118-107-139-87.sslip.io/book/vetriva" class="booking__btn">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18M9 15l2 2 4-4"/></svg>
+              Book Online
+            </a>
+            <a href="tel:+923239737896" class="booking__call">or call +92 323 9737896</a>
+          </div>
         </div>
-
-        <form class="form reveal" id="bookingForm" novalidate>
-          <div class="field-row">
-            <label class="field">
-              <span>Your name</span>
-              <input type="text" name="name" autocomplete="name" required>
-            </label>
-            <label class="field">
-              <span>Phone number</span>
-              <input type="tel" name="phone" autocomplete="tel" placeholder="03XX XXXXXXX" required>
-            </label>
-          </div>
-          <div class="field-row">
-            <label class="field">
-              <span>Pet's name</span>
-              <input type="text" name="pet" required>
-            </label>
-            <label class="field">
-              <span>Pet type</span>
-              <select name="species" required>
-                <option value="">Select</option>
-                <option>Dog</option>
-                <option>Cat</option>
-                <option>Bird</option>
-                <option>Rabbit</option>
-                <option>Other</option>
-              </select>
-            </label>
-          </div>
-          <div class="field-row">
-            <label class="field">
-              <span>Service</span>
-              <select name="service" required>
-                <option value="">Select</option>
-                <optgroup label="Preventive Care">
-                  <option>Wellness Examination</option>
-                  <option>Vaccination</option>
-                  <option>Deworming</option>
-                  <option>Microchipping</option>
-                </optgroup>
-                <optgroup label="Surgery &amp; Treatment">
-                  <option>Surgery</option>
-                  <option>Neutering &amp; Spaying</option>
-                  <option>Dentistry</option>
-                  <option>Exotic Animals</option>
-                </optgroup>
-                <optgroup label="Diagnostics">
-                  <option>Laboratory</option>
-                  <option>Digital X-rays</option>
-                  <option>Ultrasound</option>
-                  <option>MRI &amp; CT Scan</option>
-                  <option>ECG &amp; ECO</option>
-                </optgroup>
-                <optgroup label="Nutrition &amp; Care">
-                  <option>Diet Management</option>
-                  <option>Pet Food</option>
-                  <option>Grooming</option>
-                </optgroup>
-                <option>Other</option>
-              </select>
-            </label>
-            <label class="field">
-              <span>Preferred date</span>
-              <input type="date" name="date" required>
-            </label>
-          </div>
-          <label class="field">
-            <span>Anything we should know? <em>(optional)</em></span>
-            <textarea name="notes" rows="3"></textarea>
-          </label>
-          <p class="form-error" id="formError" role="alert" hidden>Please fill in all required fields.</p>
-          <button type="submit" class="btn btn--primary btn--block">
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.7-5A9 9 0 1 1 8 19.3z"/></svg>
-            Send on WhatsApp
-          </button>
-        </form>
       </div>
 
       <svg class="wave wave--bottom" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true">
@@ -461,27 +496,27 @@
 
   <!-- ============ FOOTER ============ -->
   <footer class="footer texture">
-    <svg class="wave wave--top" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
-      <path d="M0 0h1440v30c-220 60-420 70-700 30C460 20 240 30 0 80Z"/>
-    </svg>
     <div class="container footer__grid">
       <div class="footer__brand">
         <img src="assets/img/logo-white.png" alt="Vetriva Animal Hospital" width="705" height="628">
         <p>Expert, gentle veterinary care for the pets you love, right here in Islamabad.</p>
+        <a href="https://vetriva.118-107-139-87.sslip.io/book/vetriva" class="footer__book">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18M9 15l2 2 4-4"/></svg>
+          Book Appointment
+        </a>
       </div>
-      <div>
+      <nav class="footer__col" aria-label="Explore">
         <h4>Explore</h4>
         <ul>
           <li><a href="about.html">About Us</a></li>
           <li><a href="#services">Services</a></li>
           <li><a href="#facility">Facility</a></li>
           <li><a href="#why">Why Us</a></li>
-          <li><a href="dog-products.html">Dog Products</a></li>
-          <li><a href="cat-products.html">Cat Products</a></li>
-          <li><a href="#book">Book Appointment</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
         </ul>
-      </div>
-      <div>
+      </nav>
+      <nav class="footer__col" aria-label="Services">
         <h4>Services</h4>
         <ul>
           <li><a href="service-wellness-examination.html">Wellness Examination</a></li>
@@ -489,23 +524,37 @@
           <li><a href="service-surgery.html">Surgery</a></li>
           <li><a href="service-grooming.html">Grooming</a></li>
         </ul>
-      </div>
-      <div>
+      </nav>
+      <div class="footer__col footer__contact">
         <h4>Get In Touch</h4>
         <ul>
-          <li>Shop 1 &amp; 2 Basement, Pakeeza Cash and Carry, The Arcadia Plaza, D Markaz, Gulberg Residencia, Islamabad</li>
-          <li><a href="tel:+923239737896">+92 323 9737896</a></li>
-          <li><a href="mailto:info@vetriva.pk">info@vetriva.pk</a></li>
+          <li>
+            <span class="footer__ico"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <span>Shop 1 &amp; 2 Basement, Pakeeza Cash and Carry, The Arcadia Plaza, D Markaz, Gulberg Residencia, Islamabad</span>
+          </li>
+          <li>
+            <span class="footer__ico"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>
+            <a href="tel:+923239737896">+92 323 9737896</a>
+          </li>
+          <li>
+            <span class="footer__ico"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span>
+            <a href="mailto:info@vetriva.pk">info@vetriva.pk</a>
+          </li>
+          <li>
+            <span class="footer__ico"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+            <span>Mon &ndash; Sat: 10 am &ndash; 9 pm<br>Sunday: 12 pm &ndash; 6 pm</span>
+          </li>
         </ul>
-        <div class="socials">
-          <!-- TODO: add real social media links -->
-          <a href="#" aria-label="Facebook"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
-          <a href="#" aria-label="Instagram"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".5"/></svg></a>
-        </div>
       </div>
     </div>
     <div class="container footer__bottom">
       <p>&copy; <span id="year">2026</span> Vetriva Animal Hospital. All rights reserved.</p>
+      <div class="socials" aria-label="Follow us">
+        <!-- TODO: add real social media links -->
+        <a href="#" aria-label="Facebook"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".5"/></svg></a>
+        <a href="https://wa.me/923239737896" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 32 32" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-1-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.2 1.3 3.4c.2.2 2.3 3.6 5.7 5 2.1.9 2.9 1 4 .8.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5l-.6-.3z"/></svg></a>
+      </div>
       <p class="credit">Photos from Unsplash &amp; Pexels &middot; Developed by <a href="https://nextcore.com.pk/" target="_blank" rel="noopener">NextCore</a></p>
     </div>
   </footer>

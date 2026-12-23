@@ -4,7 +4,9 @@ The header, footer and WhatsApp button are copied from index.html, so after chan
 home page, re-run:
 
     python3 tools/build_service_pages.py
-    python3 tools/build_product_pages.py
+    python3 tools/build_about_page.py
+    python3 tools/build_shop_page.py
+    python3 tools/build_gallery_page.py
 
 The wording is general information for pet owners. Have your vets review it, and add anything specific
 to Vetriva (opening times, prices, equipment) before the site goes live.
@@ -35,6 +37,10 @@ ICONS = {
     'calendar': '<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>',
     'alert': '<path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/>',
     'check': '<path d="M20 6 9 17l-5-5"/>',
+}
+
+CUTOUT = {  # slug -> (cut-out picture, width, height): shown standing in the hero instead of a cover photo
+    'grooming': ('assets/img/services/grooming-cutout.webp', 1000, 927),
 }
 
 FOCUS = {  # slug -> object-position of the cover photo
@@ -306,7 +312,7 @@ SERVICES = [
          faqs=[('Can I see what you stock?', 'Our dog and cat product pages show the kinds of products we offer. Ask on WhatsApp for what is currently available.'),
                ('Do you sell prescription diets?', 'Ask us. If your pet needs a special diet, your vet will tell you which one and where to get it.'),
                ('How do I pay and collect?', 'Place your enquiry on WhatsApp and we will confirm stock, price and when you can collect.')],
-         extra=[('Dog food & products', 'dog-products.html#food'), ('Cat food & products', 'cat-products.html#food')]),
+         extra=[('Shop pet food & products', 'shop.html')]),
     dict(slug='grooming', name='Grooming', group=3, icon='scissors',
          tagline='Clean, comfortable and looking great.',
          intro='Regular grooming is about more than looks. It keeps your pet’s skin and coat healthy, helps spot lumps and skin problems early, and keeps them comfortable. We handle every pet gently and patiently.',
@@ -346,9 +352,6 @@ def shared_parts():
     tail = src[src.index('  <!-- ============ FOOTER ============ -->'):src.index('</body>')]
 
     def home_links(part):
-        part = re.sub(r'href="#book" ([^>]*)data-service="([^"]+)"',
-                      lambda m: f'href="index.html?service={quote(html.unescape(m.group(2)))}#book" {m.group(1)}data-service="{m.group(2)}"',
-                      part)
         part = part.replace('href="#home"', 'href="index.html"')
         return re.sub(r'href="#([\w-]+)"', r'href="index.html#\1"', part)
 
@@ -362,7 +365,7 @@ def build(svc):
     ename = html.escape(name)
     phrase = html.escape(name if re.search(r'[A-Z]{2}', name.replace('X-rays', '')) else name.lower())  # keeps MRI, CT, ECG in capitals
     header, tail = shared_parts()
-    book = f"index.html?service={quote(name)}#book"
+    book = "https://vetriva.118-107-139-87.sslip.io/book/vetriva"
     group = GROUPS[svc['group']]
 
     includes = '\n'.join(f'            <li><span class="check" aria-hidden="true">{icon("paw")}</span>{html.escape(t)}</li>' for t in svc['includes'])
@@ -397,6 +400,18 @@ def build(svc):
         extra = '\n'.join(f'            <a href="{h}" class="sv-extra">{html.escape(t)} <span aria-hidden="true">&rarr;</span></a>' for t, h in svc['extra'])
         extra = f'\n          <div class="sv-extras">\n{extra}\n          </div>'
 
+    if slug in CUTOUT:
+        src, w, h = CUTOUT[slug]
+        cover = f'''      <div class="sv-cutout" aria-hidden="true">
+        <span class="sv-cutout__glow"></span>
+        <img src="{src}" alt="" width="{w}" height="{h}" fetchpriority="high">
+      </div>'''
+    else:
+        cover = f'''      <div class="sv-cover" aria-hidden="true">
+        <img src="assets/img/services/{slug}.webp" alt="" style="object-position: {FOCUS[slug]}" fetchpriority="high">
+        <span class="sv-badge">{icon(svc['icon'])}</span>
+      </div>'''
+
     doc = f'''<!doctype html>
 <html lang="en">
 <head>
@@ -420,15 +435,9 @@ def build(svc):
 
   <main>
     <section class="page-hero sv-hero texture">
-      <div class="sv-cover" aria-hidden="true">
-        <img src="assets/img/services/{slug}.webp" alt="" style="object-position: {FOCUS[slug]}" fetchpriority="high">
-        <span class="sv-badge">{icon(svc['icon'])}</span>
-      </div>
+{cover}
       <div class="container page-hero__grid">
         <div class="page-hero__copy">
-          <nav class="crumbs" aria-label="Breadcrumb">
-            <a href="index.html">Home</a><span aria-hidden="true">/</span><a href="index.html#services">Services</a><span aria-hidden="true">/</span><span aria-current="page">{ename}</span>
-          </nav>
           <p class="sv-group">{html.escape(group)}</p>
           <h1>{ename}</h1>
           <p class="page-hero__lead">{html.escape(svc['tagline'])}</p>

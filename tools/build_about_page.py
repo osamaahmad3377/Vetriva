@@ -40,8 +40,6 @@ def shared_parts():
     tail = src[src.index('  <!-- ============ FOOTER ============ -->'):src.index('</body>')]
 
     def home_links(part):
-        part = re.sub(r'href="#book" ([^>]*)data-service="([^"]+)"',
-                      lambda m: f'href="index.html?service={quote(html.unescape(m.group(2)))}#book" {m.group(1)}data-service="{m.group(2)}"', part)
         part = part.replace('href="#home"', 'href="index.html"')
         return re.sub(r'href="#([\w-]+)"', r'href="index.html#\1"', part)
 
@@ -110,20 +108,16 @@ def build():
 
   <main>
     <section class="page-hero sv-hero texture">
-      <div class="sv-cover" aria-hidden="true">
-        <img src="assets/img/photos/vet-cat.webp" alt="" style="object-position: 45% 40%" fetchpriority="high">
-        <span class="sv-badge">{icon("heart")}</span>
+      <div class="sv-cover">
+        <img src="assets/img/photos/clinic-front.webp" alt="The Vetriva Animal Hospital clinic front, with its emergency, home services and grooming signs" width="1216" height="916" fetchpriority="high">
       </div>
       <div class="container page-hero__grid">
         <div class="page-hero__copy">
-          <nav class="crumbs" aria-label="Breadcrumb">
-            <a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">About Us</span>
-          </nav>
           <p class="sv-group">About Vetriva</p>
           <h1>About <span class="script">Us</span></h1>
           <p class="page-hero__lead">Expert, gentle veterinary care for the pets you love, right here in Islamabad.</p>
           <div class="page-hero__actions">
-            <a href="index.html#book" class="btn btn--light">Book appointment</a>
+            <a href="https://vetriva.118-107-139-87.sslip.io/book/vetriva" class="btn btn--light">Book appointment</a>
             <a href="index.html#contact" class="page-hero__switch">Find us <span aria-hidden="true">&rarr;</span></a>
           </div>
         </div>
@@ -144,8 +138,8 @@ def build():
 {species}
           </ul>
         </div>
-        <div class="ab-photo reveal">
-          <img src="assets/img/services/wellness-examination.webp" alt="A vet examining a dog" width="1400" height="933" loading="lazy">
+        <div class="ab-photo ab-photo--story reveal">
+          <img src="assets/img/photos/vet-kitten.webp" alt="A Vetriva vet gently holding up a white kitten" width="694" height="828" loading="lazy">
         </div>
       </div>
     </section>
@@ -172,7 +166,7 @@ def build():
             <ul>
 {pillars}
             </ul>
-            <a href="index.html#book" class="btn btn--primary">Book now</a>
+            <a href="https://vetriva.118-107-139-87.sslip.io/book/vetriva" class="btn btn--primary">Book now</a>
           </div>
         </div>
       </div>
@@ -198,7 +192,7 @@ def build():
             <p>Book a visit, or message us on WhatsApp with any questions about your pet.</p>
           </div>
           <div class="pcta__actions">
-            <a href="index.html#book" class="btn btn--light">Book appointment</a>
+            <a href="https://vetriva.118-107-139-87.sslip.io/book/vetriva" class="btn btn--light">Book appointment</a>
             <a href="{wa("Hello Vetriva, I would like to know more about the clinic.")}" class="pcta__wa" target="_blank" rel="noopener">Ask on WhatsApp <span aria-hidden="true">&rarr;</span></a>
           </div>
         </div>
