@@ -297,60 +297,6 @@ if (galleryGrid) {
   });
 }
 
-// Smooth scrolling for mouse wheels: each wheel notch glides instead of jumping.
-// Trackpads, touch screens, keyboard, scrollbar and links keep the browser's own scrolling,
-// which is already smooth (smoothing them twice is what makes a page feel laggy).
-(() => {
-  const fine = window.matchMedia('(pointer: fine)').matches;
-  if (!fine || reduceMotion) return;
-
-  const TAU = 85;   // ms: how quickly the glide settles (higher = floatier)
-  let current = window.scrollY;
-  let target = current;
-  let running = false;
-  let lastT = 0;
-
-  // trackpads send many small, precise deltas; a wheel sends notches
-  const isTrackpad = (e) => (e.wheelDeltaY ? e.wheelDeltaY === -3 * e.deltaY : e.deltaMode === 0);
-
-  // true when the wheel is over a box that can still scroll in that direction itself
-  const insideScroller = (e) => {
-    for (const el of e.composedPath()) {
-      if (el === document.body || el === document.documentElement || !(el instanceof Element)) break;
-      if (el.scrollHeight <= el.clientHeight) continue;
-      const oy = getComputedStyle(el).overflowY;
-      if (oy !== 'auto' && oy !== 'scroll') continue;
-      if (e.deltaY < 0 ? el.scrollTop > 0 : el.scrollTop + el.clientHeight < el.scrollHeight - 1) return true;
-    }
-    return false;
-  };
-
-  const step = (t) => {
-    const dt = lastT ? Math.min(t - lastT, 50) : 16;
-    lastT = t;
-    current += (target - current) * (1 - Math.exp(-dt / TAU));   // same feel at 60 Hz and 120 Hz
-    if (Math.abs(target - current) < 0.5) current = target;
-    window.scrollTo({ top: current, behavior: 'instant' });
-    if (current !== target) requestAnimationFrame(step);
-    else { running = false; lastT = 0; }
-  };
-
-  window.addEventListener('wheel', (e) => {
-    if (e.ctrlKey || e.defaultPrevented || isTrackpad(e)) return;   // pinch-zoom, trackpad: native
-    if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
-    if (nav.classList.contains('is-open') || document.documentElement.classList.contains('no-scroll') || insideScroller(e)) return;
-    e.preventDefault();
-    if (!running) current = target = window.scrollY;
-    const unit = e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? window.innerHeight : 1;
-    const max = document.documentElement.scrollHeight - window.innerHeight;
-    target = Math.max(0, Math.min(max, target + e.deltaY * unit));
-    if (!running) { running = true; requestAnimationFrame(step); }
-  }, { passive: false });
-
-  // any other kind of scroll (keys, scrollbar, links, trackpad) resets the glide to the real position
-  window.addEventListener('scroll', () => { if (!running) current = target = window.scrollY; }, { passive: true });
-})();
-
 // Hero: pause its looping animations while it is off screen, so they cost nothing while scrolling
 if (heroSection && 'IntersectionObserver' in window) {
   new IntersectionObserver(([entry]) => {
