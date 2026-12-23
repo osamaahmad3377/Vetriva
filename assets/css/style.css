@@ -1135,6 +1135,7 @@ html.no-scroll { overflow: hidden; }
 }
 .socials a .icon { width: 17px; height: 17px; }
 .socials a:hover { background: var(--teal); border-color: var(--teal); color: var(--navy); transform: translateY(-2px); }
+.socials a[aria-label="WhatsApp"]:hover { background: #25D366; border-color: #25D366; color: var(--white); }
 .footer__bottom {
   display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px 24px;
   padding: 22px 0 26px; border-top: 1px solid rgba(255, 255, 255, .1); font-size: .85rem;
@@ -1148,10 +1149,11 @@ html.no-scroll { overflow: hidden; }
 .wa-float {
   position: fixed; right: 22px; bottom: 22px; z-index: 40;
   width: 58px; height: 58px; border-radius: 50%; display: grid; place-items: center;
-  background: var(--navy); color: var(--white); border: 3px solid var(--white);
-  box-shadow: var(--shadow-lg); transition: transform .25s var(--ease);
+  background: #25D366; color: var(--white); border: 3px solid var(--white); /* WhatsApp brand green */
+  box-shadow: 0 14px 30px -10px rgba(37, 211, 102, .55), 0 6px 14px rgba(0, 0, 0, .12);
+  transition: transform .25s var(--ease), background .25s;
 }
-.wa-float:hover { transform: scale(1.08); }
+.wa-float:hover { transform: scale(1.08); background: #1EBE5A; }
 .wa-float svg { width: 28px; height: 28px; }
 
 /* ---------- Reveal ---------- */
